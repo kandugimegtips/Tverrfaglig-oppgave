@@ -1,4 +1,3 @@
-
 :root {
     --primary: #2a5a3b;       
     --accent: #d4af37;       
@@ -25,7 +24,7 @@ body {
 
 /* Typografi */
 h1, h2, h3 {
-    font-family: 'Georgia', Garamond, serif; /* Gir en mer klassisk og elegant look */
+    font-family: 'Georgia', Garamond, serif; 
     font-weight: 500;
     color: var(--text-main);
     letter-spacing: -0.02em;
@@ -156,7 +155,7 @@ nav {
     background: var(--bg-card);
     padding: 2.5rem;
     border-radius: 8px;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02); /* Svært subtil skygge */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02); 
     border: 1px solid var(--border);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
@@ -209,7 +208,6 @@ nav {
     margin-bottom: 0.5rem;
 }
 
-
 .contact-section {
     max-width: 800px;
     margin: 0 auto;
@@ -243,15 +241,12 @@ nav {
     opacity: 0.7;
 }
 
-
 @media (max-width: 768px) {
     header { padding: 1.5rem 5%; }
     .container { padding: 4rem 5%; }
     .hero h1 { font-size: 2.2rem; }
     .nav-links li { margin-left: 1.5rem; }
 }
-
-
 
 .mySlides img, 
 .mySlides video {
@@ -274,13 +269,13 @@ nav {
     border: 1px solid var(--border);
 }
 
-/* De blå pil-knappene */
+/* De pil-knappene */
 .slider-btn {
     cursor: pointer;
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-    background-color: var(--primary); /* Bruker din grønnfarge */
+    background-color: var(--primary); 
     color: white;
     border: none;
     padding: 0.9rem 0.7rem;
@@ -305,11 +300,10 @@ nav {
     font-weight: 500;
     letter-spacing: 0.08em;
     padding: 0.7rem;
-    background-color: rgba(190, 196, 193, 0.85);
+    background-color: rgba(42, 90, 59, 0.85); /* Gjort mørkegrønn for bedre kontrast */
     text-transform: uppercase;
     width: 100%;
 }
-
 
 .fade {
     animation: fadeEffect 0.4s ease;
